@@ -87,4 +87,4 @@ List links and description
 * [Chainlist](https://chainlist.org/) - Helping users connect to EVM powered networks
 * [REKT](https://rekt.news/leaderboard/) - Rekt News is a leading online platform offering timely and concise information on decentralized finance (DeFi), blockchain, and the cryptocurrency industry
 * [Smart Contract Security Chapter](https://github.com/ethereumbook/ethereumbook/blob/develop/09smart-contracts-security.asciidoc) - Chapter 9 from Ethereum book.
-
+* [CryptoStrapon crypto-scam-glossary](https://github.com/cryptostrapon/crypto-scam-glossary) - Open glossary of crypto scam vectors, with mechanics, red flags and recovery steps.
