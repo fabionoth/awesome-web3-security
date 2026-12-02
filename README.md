@@ -38,6 +38,7 @@ List links and description
 * [Rug PUll Detector](http://rugpulldetector.com/) - Find the smart contract of the token and copy solidity code
 ### <a name="sast"> SAST/DAST/Unity Test Analysis
 * [Brownie](https://eth-brownie.readthedocs.io/en/stable/) - Brownie is a Python-based development and testing framework for smart contracts targeting the Ethereum Virtual Machine.
+* [Crypto Winter Solidity Quick-Check](https://crypto-winter.xyz/en/tools/solidity-check/) - Browser-local zero-upload Solidity quick-check for 10 SWC vulnerability patterns plus 6-chain EVM contract risk triage.
 * [Ethereum Security Box](https://github.com/trailofbits/eth-security-toolbox) - This repository contains scripts to create a Docker container preinstalled and preconfigured with all of Trail of Bits’ Ethereum security tools.
 * [Foundry](https://github.com/foundry-rs/foundry) - Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.
 * [Hardhat](https://hardhat.org/) - Hardhat is a development environment for Ethereum software
