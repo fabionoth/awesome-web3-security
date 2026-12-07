@@ -25,6 +25,7 @@ List links and description
 ### <a name="forensics"> Forensics
 * [abi-decompiler](https://github.com/Decurity/abi-decompiler) - The purpose of abi-decompiler is to implement a simple tools to recover ABI of EVM smart contracts, including function names.
 * [DeDaub](https://app.dedaub.com/decompile) - The Dedaub decompiler takes Ethereum Virtual Machine (EVM) bytecode and produces more readable Solidity-like code.
+* [evm-patch-drift-oracle](https://github.com/pjrpjr/evm-patch-drift-oracle) - Zero-dependency Python CLI & forensic inspector for resolving EIP-1967/Beacon/ZeppelinOS/EIP-1167 proxies, matching Sourcify v2 metadata, and running read-only Keccak-256 `eth_call` probes across 8 EVM chains and 14 DeFi protocol watchlists.
 * [Panoramix](https://github.com/palkeo/panoramix) -This is an EVM decompiler.
 ### <a name="testing"> Testing
 * [BSCheck](https://bscheck.eu/) - Free Binance Smart Chain token analyzer
