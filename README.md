@@ -26,6 +26,7 @@ List links and description
 * [abi-decompiler](https://github.com/Decurity/abi-decompiler) - The purpose of abi-decompiler is to implement a simple tools to recover ABI of EVM smart contracts, including function names.
 * [DeDaub](https://app.dedaub.com/decompile) - The Dedaub decompiler takes Ethereum Virtual Machine (EVM) bytecode and produces more readable Solidity-like code.
 * [Panoramix](https://github.com/palkeo/panoramix) -This is an EVM decompiler.
+* [Recupero Open Blockchain Forensics Registries](https://github.com/DONJELESEIN/recupero-open-registries) - Verified CC-BY-4.0 JSON/CSV datasets for crypto incident response: 42 freezable stablecoin contracts vs. 37 non-freezable/custodian traps (incl. BNB Chain BSC-USD), 9 audited exchange law-enforcement intake channels, U.S. FBI IC3 2023–2025 loss benchmarks, and 14 FBI/FTC/CFTC recovery-scam markers.
 ### <a name="testing"> Testing
 * [BSCheck](https://bscheck.eu/) - Free Binance Smart Chain token analyzer
 * [QuillCheck](https://check.quillai.network/) - Safeguard your web3 investments with our AI Agent. Uncover honeypots, understand token permissions, and get comprehensive market insights. Shield yourself from rugpulls and scam tokens. DYOR here!
