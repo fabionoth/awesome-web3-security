@@ -35,6 +35,7 @@ List links and description
 * [TRONSEC](https://tronsec.io/app/) - Read-only browser security workbench for TRON: wallet scanner, AML heuristics, contract risk signals, transaction decoder, and URL/phishing checks. Open-source: [github.com/jamejohns/tronsec](https://github.com/jamejohns/tronsec).
 * [RugLens](https://mrvlyouknowwho.github.io/ruglens/) - Free open-source honeypot & rug-pull checker for EVM tokens and TON jettons. Live sell simulation, contract flags, holder concentration and liquidity, in-browser with no sign-up. [Source](https://github.com/mrvlyouknowwho/ruglens).
 * [TokenSniffer](https://tokensniffer.com/) - Automated scam detection, auditing, and metrics
+* [TON Lens Pro](https://ton-lens.nm-jozefherak1.workers.dev/) - Free TON Jetton and wallet safety scanner checking mintability, admin keys, holder distribution, STON.fi liquidity, and 24h volume, plus live TON news and a built-in AI analyst. [GitHub](https://github.com/aneviem441-lab/ton-lens-pro).
 * [Rug PUll Detector](http://rugpulldetector.com/) - Find the smart contract of the token and copy solidity code
 ### <a name="sast"> SAST/DAST/Unity Test Analysis
 * [Brownie](https://eth-brownie.readthedocs.io/en/stable/) - Brownie is a Python-based development and testing framework for smart contracts targeting the Ethereum Virtual Machine.
