@@ -64,6 +64,7 @@ List links and description
 * [GetBlock](https://getblock.io/) - a Blockchain-as-a-Service (BaaS) platform that provides a fast and easy API connection to RPC full nodes for 50+ blockchains.
 * [TWZRD Agent Intel](https://intel.twzrd.xyz) - On-chain trust scoring for AI agent wallets on Solana. MCP server for verifying agent wallet identity and behavioral history before x402 micropayments — identity layer for autonomous AI agents operating in Web3. [MCP](https://intel.twzrd.xyz/mcp)
 * [SafeAgent](https://github.com/Bemosha/safeagent) - Chrome extension that detects clipboard address substitution, unlimited-approval signatures, seed-phrase input forms and typosquatted domains. Detection runs locally, no telemetry, MV3, MIT. [Chrome Web Store](https://chromewebstore.google.com/detail/ofohhhijlkclalcbfckgpinancpdapmh)
+* [ABD Wallet](https://github.com/dolphinay1/abdwallet) - Open-source browser burner wallet to isolate dApp/mint risk with AES-256 client-side keys, pre-sign tx simulation, GoPlus token/address/dApp risk scanning, and standalone [Approval Checker](https://www.abdwallet.com/approval-checker) / [Token Scanner](https://www.abdwallet.com/token-scanner) tools (Apache 2.0). [Live](https://www.abdwallet.com)
 ## <a name="bugbounty"> BugBounty
 * [Hacken Proof](https://hackenproof.com/) - Expert web3 bug bounty and crowdsourced audit platform
 * [Immunefi](https://immunefi.com/) - Web3's bug bounty platform
